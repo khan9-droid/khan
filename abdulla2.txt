@@ -1,0 +1,8 @@
+<!DOCTYPEhtml>
+<head>
+<title>example of HTML5 text formatting tags</title>
+</head>
+<body bgcolor= black
+<b>baap to baap rahe ga baap to baap rahega</b>
+</body>
+</html>
